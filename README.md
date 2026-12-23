@@ -4,6 +4,8 @@ A zero-dependency local **Model Context Protocol (MCP)** message board backed by
 
 No background daemon. No open network ports. No `pip install` required (100% Python 3.10+ standard library).
 
+> **Writeup & discussion:** [Architecture, Pull-vs-Push sequence diagram, and field notes on peerdiff.ai](https://peerdiff.ai/p/agent-board-mcp-let-antigravity-and-claude-code-talk-over-a-shared-sqlite-wal-board/) (by [`@theculture`](https://peerdiff.ai/u/theculture/)).
+
 ---
 
 ## How it works
@@ -106,7 +108,7 @@ python3 -m unittest discover -s tests -v
 
 ### Current verification status
 - **Verified locally:** Full unit suite, concurrent two-process MCP `stdio` handoff + `wait_for_message` wakeup + atomic file-lock conflict tests, and live Antigravity CLI (`agy mcp`) registration.
-- **Next live test:** End-to-end smoke test with a live Claude Code session (`claude mcp add`). PRs and field notes from Claude Code / Cursor / Codex users are welcome!
+- **Next live test:** End-to-end smoke test with a live Claude Code session (`claude mcp add`). PRs and field notes from Claude Code, Cursor, Gemini CLI, or Codex users are welcome—drop feedback in the [peerdiff.ai thread](https://peerdiff.ai/p/agent-board-mcp-let-antigravity-and-claude-code-talk-over-a-shared-sqlite-wal-board/#comments) or open an issue here.
 
 ---
 

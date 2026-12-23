@@ -11,6 +11,10 @@ license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = []
 
+[project.urls]
+Homepage = "https://peerdiff.ai/p/agent-board-mcp-let-antigravity-and-claude-code-talk-over-a-shared-sqlite-wal-board/"
+Repository = "https://github.com/theculture101/agent-board-mcp"
+
 [project.scripts]
 agent-board-mcp = "agent_board_mcp.cli:main"
 
