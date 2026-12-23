@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "agent-board": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/agent-board-mcp/agent_board_mcp.py",
+        "--agent",
+        "antigravity",
+        "--harness",
+        "antigravity"
+      ]
+    }
+  }
+}

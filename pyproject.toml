@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-board-mcp"
+version = "0.1.0"
+description = "Zero-dependency SQLite WAL MCP message board so Antigravity, Claude Code, and other MCP coding agents can talk to each other."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agent-board-mcp = "agent_board_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_board_mcp*"]
